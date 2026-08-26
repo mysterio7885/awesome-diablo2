@@ -9,8 +9,10 @@ This list favors useful, maintained resources over exhaustive coverage. Unless a
 - [Official Resources](#official-resources)
 - [Databases and References](#databases-and-references)
 - [Build Planners and Calculators](#build-planners-and-calculators)
+- [Item Evaluation and Inventory](#item-evaluation-and-inventory)
 - [Live Trackers](#live-trackers)
 - [Trading](#trading)
+- [Run and Collection Trackers](#run-and-collection-trackers)
 - [Single-Player and Save Tools](#single-player-and-save-tools)
 - [Modding Tools](#modding-tools)
 - [Mods and Total Conversions](#mods-and-total-conversions)
@@ -27,6 +29,7 @@ This list favors useful, maintained resources over exhaustive coverage. Unless a
 
 ## Databases and References
 
+
 - [D2Emu Database](https://d2emu.com/db) - Searchable D2R and Reign of the Warlock database covering items, runewords, recipes, skills, monsters, areas, NPCs, and quests.
 - [D2Emu Guide](https://d2emu.com/guide) - Reference guide for builds, runewords, breakpoints, Terror Zones, cube recipes, crafting, farming, and rushing.
 - [D2R Guide](https://d2r.guide/) - Compact cheat sheet for areas, breakpoints, runes, gems, cube recipes, runewords, and farming.
@@ -34,37 +37,44 @@ This list favors useful, maintained resources over exhaustive coverage. Unless a
 - [Icy Veins Diablo II](https://www.icy-veins.com/d2/) - Build, leveling, farming, and game-system guides for D2R and Reign of the Warlock.
 - [Maxroll Diablo II](https://maxroll.gg/d2) - Build guides, tier lists, farming guides, and reference material.
 - [PureDiablo Diablo II](https://www.purediablo.com/diablo-2) - Long-running collection of guides, builds, news, reference pages, and community discussion.
+- [The Amazon Basin](https://theamazonbasin.com/wiki/index.php/Diablo_II) - In-depth mechanics wiki covering attributes, skills, items, monsters, areas, treasure classes, classic Diablo II, D2R, and Reign of the Warlock.
 
 ## Build Planners and Calculators
 
 - [D2Emu Chest Drop Calculator](https://d2emu.com/chest) - Chest-drop simulator for calculating high-rune and other loot odds across Diablo II chest types.
 - [D2R Tools](https://d2r-tools.com/) - Attack-speed, experience, and item-generation tools.
-- [D2Runes](https://d2runes.io/) - Rune and runeword explorer with filtering and recipe references.
-- [DiabloBytes Tools](https://diablobytes.com/d2-resurrected/tools/) - Collection of D2R calculators, trackers, build resources, and reference tools.
+- [Horadric Cube Crafting Calculator](https://horadriccu.be/crafting-calculator.html) - Calculates crafted-item levels and available affixes from character and input-item levels.
 - [Maxroll D2Planner](https://maxroll.gg/d2/d2planner/) - Interactive character planner for skills, equipment, stats, and mercenaries.
 - [Silospen's Drop Calculator](https://dropcalc.silospen.com/) - Drop calculator for Diablo II and Diablo II: Resurrected.
-- [Tome of D2](https://apps.apple.com/us/app/tome-of-d2/id1446555252) - Mobile reference with runewords, calculators, trackers, and Holy Grail features.
+- [Warren's IAS Calculator](https://warren1001.github.io/IAS_Calculator/) - Detailed attack-speed breakpoint calculator updated for D2R 3.3, including dual wielding, wereforms, auras, slows, and Warlock skills.
+
+## Item Evaluation and Inventory
+
+- [D2 Charsi Food](https://www.d2charsifood.com/) - Scores and compares magic, rare, and crafted charms, jewelry, circlets, jewels, gloves, and boots using configurable use-case weights.
 
 ## Live Trackers
 
+- [D2Emu Online Terror Zones](https://d2emu.com/tz) - Live online Terror Zone tracker with upcoming-zone predictions.
+- [D2Emu Offline Terror Zone Calendar](https://d2emu.com/tz-sp) - Calendar for predicting single-player Terror Zones from the local game schedule.
 - [D2Emu Diablo Clone Tracker](https://d2emu.com/dclone) - Live regional Uber Diablo spawn progress across game modes.
 - [D2Emu Ladder](https://d2emu.com/ladder) - Searchable current and historical D2R ladder standings with character progress, deaths, charts, and filters.
 - [D2Emu Nights of Terror](https://d2emu.com/nights-of-terror) - Tracker for the rotating holiday-zone modifiers used during the Nights of Terror event.
-- [D2Emu Offline Terror Zone Calendar](https://d2emu.com/tz-sp) - Calendar for predicting single-player Terror Zones from the local game schedule.
-- [D2Emu Online Terror Zones](https://d2emu.com/tz) - Live online Terror Zone tracker with upcoming-zone predictions.
 - [D2Emu Terror Zone History](https://d2emu.com/tz-history) - Searchable history of previous online Terror Zone rotations.
 
 
 ## Trading
 
-- [d2jsp Diablo II: Resurrected Trading](https://forums.d2jsp.org/forum.php?f=268) - Long-running forum marketplace using its own forum-gold economy.
 - [Diablo2.io Trade](https://diablo2.io/trade/) - Searchable player listings backed by Diablo2.io accounts and item records.
 - [Traderie Diablo II: Resurrected](https://traderie.com/diablo2resurrected) - Structured item listings, offers, filters, and price-history tools.
+
+## Run and Collection Trackers
+
+- [D2R Run Counter](https://www.d2r-counter.com/) - Browser run timer with farming targets, loot counts, session summaries, rush tracking, and saved statistics.
+- [D2R Rune Tracker](https://d2r-runetracker.com/) - Private, local-browser rune inventory and runeword-planning tool with offline support.
 
 ## Single-Player and Save Tools
 
 - [D2Emu Hero Editor](https://d2emu.com/hero) - Browser-based editor for creating and modifying offline characters and stashes, testing equipment, and sharing builds.
-- [D2R Horadric Tools](https://github.com/crabsmadethis/d2r-horadric-tools) - Offline save and mod-extraction toolkit, with a focus on Linux and Steam Deck workflows.
 - [D2R Save Editor](https://github.com/non-npc/D2R-Save-Editor) - Open-source editor for offline D2R character saves.
 - [D2RLoader](https://github.com/shupershuff/Diablo2RLoader) - Profile and multi-instance launcher with optional tracker integrations and no gameplay automation.
 - [GoMule](https://gomule.sourceforge.io/) - Cross-platform muling and stash-management application for single-player characters.
@@ -92,22 +102,20 @@ This list favors useful, maintained resources over exhaustive coverage. Unless a
 
 ## Developer Resources
 
-- [D2 Data](https://github.com/blizzhackers/d2data) - Extracted D2R game data published as structured JSON.
 - [D2MOO](https://github.com/ThePhrozenKeep/D2MOO) - Open-source Diablo II reimplementation and binary-patching research project.
+- [D2 Data](https://github.com/blizzhackers/d2data) - Extracted D2R game data published as structured JSON.
 - [D2S Format](https://github.com/krisives/d2s-format) - Documentation and examples for the Diablo II character-save format.
 - [D2SSharp](https://github.com/ResurrectedTrader/D2SSharp) - .NET library for reading and writing modern D2R character and item files.
 - [Halbu](https://github.com/feored/halbu) - Rust library and command-line tool for parsing and editing D2R save files.
-- [libd2](https://github.com/jaenster/libd2) - Clean-room, deterministic Diablo II gameplay-core project written in Zig.
-- [OpenD2](https://github.com/eezstreet/OpenD2) - Open-source engine reimplementation for classic Diablo II.
 
 ## Communities
 
 - [D2Emu Community Directory](https://d2emu.com/community) - Community showcase linking D2R streamers, creators, tools, and related projects.
-- [Diablo2.io Forums](https://diablo2.io/forums/) - Discussion boards for builds, mechanics, trading, feedback, and community projects.
-- [PureDiablo Discord](https://www.purediablo.com/join-the-purediablo-discord) - Community chat for Diablo discussion, help, trading, and group finding.
-- [PureDiablo Forums](https://www.purediablo.com/forums/) - Long-running forums covering Diablo II strategy, single-player, trading, and modding.
-- [r/Diablo2](https://www.reddit.com/r/diablo2/) - General Diablo II community spanning classic Lord of Destruction, D2R, and major mods.
 - [r/Diablo_2_Resurrected](https://www.reddit.com/r/Diablo_2_Resurrected/) - Community focused specifically on Diablo II: Resurrected.
+- [r/Diablo2](https://www.reddit.com/r/diablo2/) - General Diablo II community spanning classic Lord of Destruction, D2R, and major mods.
+- [Diablo2.io Forums](https://diablo2.io/forums/) - Discussion boards for builds, mechanics, trading, feedback, and community projects.
+- [PureDiablo Forums](https://www.purediablo.com/forums/) - Long-running forums covering Diablo II strategy, single-player, trading, and modding.
+
 
 ## Speedrunning
 
@@ -136,4 +144,3 @@ Suggestions and corrections are welcome. Before opening an issue or pull request
 
 - Inclusion is not an endorsement. Users should review each project's license, privacy policy, safety guidance, and game-mode restrictions themselves.
 - Diablo, Diablo II, Lord of Destruction, Diablo II: Resurrected, and Battle.net are trademarks or registered trademarks of Blizzard Entertainment. This community list is not affiliated with or endorsed by Blizzard Entertainment.
-
