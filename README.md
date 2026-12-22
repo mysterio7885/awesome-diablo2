@@ -69,6 +69,7 @@ This list favors useful, maintained resources over exhaustive coverage. Unless a
 
 ## Run and Collection Trackers
 
+- [D2 Hustlers Holy Grail Tracker](https://d2hustlers.com/tools/holy-grail) - Free D2R grail tracker for uniques, sets, runewords, and runes, with shareable progress cards and an OBS overlay for streamers.
 - [D2R Run Counter](https://www.d2r-counter.com/) - Browser run timer with farming targets, loot counts, session summaries, rush tracking, and saved statistics.
 - [D2R Rune Tracker](https://d2r-runetracker.com/) - Private, local-browser rune inventory and runeword-planning tool with offline support.
 
